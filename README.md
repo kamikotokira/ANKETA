@@ -1,1 +1,1 @@
-# ANKETA
+https://kamikotokira.github.io/ANKETA/
